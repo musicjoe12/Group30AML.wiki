@@ -33,7 +33,7 @@
 
 * focused media page (so when you click on a book it shows you details and a description)
 * Adding a removal feature on manage media page (thinking to have a manage button on the manage media page and when u click that it comes up with remove buttons or an X on all the books like how it does on an iPhone when u wanna uninstall an app)
-* And then maybe not today but I’ll do a add media button as well where it opens up a form that you fill out with name description author and picture to add new media
+* Add media button as well where it opens up a form that you fill out with name description author and picture to add new media
 * working on homepage
 * start working on manage inventory 
 
