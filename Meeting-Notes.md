@@ -52,4 +52,4 @@
 ### Back-End
 
 * CRUD 
-* connect manage media page to backend
+* connect manage inventory page to backend
