@@ -41,3 +41,15 @@
  
 * models for db 
 * displaying raw json data
+
+## Day 4: 17/11/2024
+
+### Front-End
+
+* Starting media search use case implimentation 
+* Continue working on manage inventory use case  
+
+### Back-End
+
+* CRUD 
+* connect manage media page to backend
