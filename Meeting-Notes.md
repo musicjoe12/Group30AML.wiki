@@ -52,4 +52,15 @@
 ### Back-End
 
 * CRUD 
-* connect manage inventory page to backend
+* Connect manage inventory page to backend
+
+## Day 5: 18/11/2024
+
+### Front-End
+
+* Continue with manage inventory
+* Continue with Manage Media Page 
+
+### Back-End 
+
+* 
