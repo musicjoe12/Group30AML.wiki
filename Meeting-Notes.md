@@ -70,6 +70,7 @@
 
 * Start work on new Search/Filter component
 * Continue with Manage Media Page 
+* Added menu drawer to enable and disable manage inventory page
 
 ### Back-End 
 
