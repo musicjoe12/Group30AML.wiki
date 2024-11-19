@@ -64,3 +64,13 @@
 ### Back-End 
 
 * 
+## Day 6: 19/11/2024
+
+### Front-End
+
+* Start work on new Search/Filter component
+* Continue with Manage Media Page 
+
+### Back-End 
+
+* 
