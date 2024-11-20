@@ -74,4 +74,14 @@
 
 ### Back-End 
 
-* 
+* Connectted search to work with backend
+## Day 7: 20/11/2024
+
+### Front-End
+
+* Continue work on new Search/Filter component (css styling)
+* Continue with Manage Media Page 
+
+### Back-End 
+
+* Connectted search to work with backend
