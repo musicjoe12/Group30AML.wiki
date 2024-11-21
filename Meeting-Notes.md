@@ -86,3 +86,16 @@
 ### Back-End 
 
 * 
+## Day 8: 21/11/2024
+
+### Front-End
+
+* Continue with Manage Media Page (implementing the reserve and borrowing functionaliy)
+
+### Back-End 
+
+* 
+
+### None-Code
+
+*Update ADRS to match the feedback we recieved (referencing and comparions)
