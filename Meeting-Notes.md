@@ -85,7 +85,9 @@
 
 ### Back-End 
 
-* 
+* Working on changing the DB branch
+* restructuring DB
+
 ## Day 8: 21/11/2024
 
 ### Front-End
@@ -94,8 +96,22 @@
 
 ### Back-End 
 
-* 
+* Finsih Changing the DB branch  
 
 ### None-Code
 
 *Update ADRS to match the feedback we recieved (referencing and comparions)
+
+
+# Sprint 2
+
+## Day 1: 25/11/2024
+
+### Front-End
+
+* Worked on separating branch selector into a different component
+* Refactoring navbar
+
+### Back-End
+
+* Transfering books between the two DBs
