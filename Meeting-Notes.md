@@ -111,6 +111,7 @@
 
 * Worked on separating branch selector into a different component
 * Refactoring navbar
+* Added interactivity for media that’s been reserved or added to the wish list on the manage media page, implemented modals
 
 ### Back-End
 
