@@ -116,3 +116,17 @@
 ### Back-End
 
 * Transfering books between the two DBs
+
+## Day 2: 26/11/2024
+
+### Front-End 
+
+* UI changes 
+* polishing UI
+* ADRs 
+* changing users UI
+
+### Back-End
+
+* Users Backend - routes, controller and model
+* Changing users 
