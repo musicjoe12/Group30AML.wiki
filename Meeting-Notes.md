@@ -125,6 +125,11 @@
 * polishing UI
 * ADRs 
 * changing users UI
+* Removed Drawer Components
+* Flip card animation to display media info on the back of the card
+* UI Fixes and alignment fix on the back of the card
+* Replaced open filters btn with filter icon
+* Added drop down menu for different media types
 
 ### Back-End
 
