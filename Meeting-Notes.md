@@ -130,6 +130,8 @@
 * UI Fixes and alignment fix on the back of the card
 * Replaced open filters btn with filter icon
 * Added drop down menu for different media types
+* Added delete confirmation modal
+* Implemented global search context to allow the navbar search to take you to browse media with the query
 
 ### Back-End
 
