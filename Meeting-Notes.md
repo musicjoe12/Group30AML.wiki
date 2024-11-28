@@ -137,3 +137,18 @@
 
 * Users Backend - routes, controller and model
 * Changing users 
+* Exporting userId between pages
+* borrowing books
+
+## Day 3: 27/11/2024
+
+### Front-End
+ 
+* Searchbar fix reimplented
+* Added login cookies to display the user and their media across all pages
+* New cookies context code
+
+### Back-End
+
+* reserving media 
+* returning media 
