@@ -159,7 +159,7 @@
  
 * Making cookies more smooth and reduce load delay
 * Css styling to make website functional on different display sizes
-* 
+* Added loader onto branch
 
 ### Back-End
 
