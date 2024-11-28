@@ -152,3 +152,16 @@
 
 * reserving media 
 * returning media 
+
+## Day 4: 28/11/2024
+
+### Front-End
+ 
+* Making cookies more smooth and reduce load delay
+* Css styling to make website functional on different display sizes
+* 
+
+### Back-End
+
+* reserving media 
+* returning media 
