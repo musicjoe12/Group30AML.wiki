@@ -202,7 +202,7 @@
 
 ### Front-End
 
-* Added paignination on browse media
+* Added pagnination on browse media
 
 ### Back-End
 
