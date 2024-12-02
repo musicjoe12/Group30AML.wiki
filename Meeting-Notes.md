@@ -197,3 +197,14 @@
 ### Back-End
 
 * Renewing Media
+
+## Day 8: 2/11/2024
+
+### Front-End
+
+* Added paignination on browse media
+
+### Back-End
+
+* 
+
