@@ -182,9 +182,11 @@
 
 ### Front-End
 
+* Attempted implement email system
 
 ### Back-End
 
+* Attempted to connect emailing service to backend
 * continue with renewing media 
 
 ## Day 7: 1/11/2024
