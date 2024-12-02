@@ -165,3 +165,33 @@
 
 * reserving media 
 * returning media 
+
+## Day 5: 29/11/2024
+
+### Front-End
+
+* Display cards same as browse media page with flip animation and have remove and extend buttons on the back of cards
+* Add drop down menu (MediaTypeSelector) with Borrowed and Reserved Options
+
+### Back-End
+
+* Start renewing media use case
+* add due date to DB
+
+## Day 6: 30/11/2024
+
+### Front-End
+
+
+### Back-End
+
+* continue with renewing media 
+
+## Day 7: 1/11/2024
+
+### Front-End
+* renew media display correct date
+
+### Back-End
+
+* Renewing Media
