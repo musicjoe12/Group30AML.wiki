@@ -203,8 +203,12 @@
 ### Front-End
 
 * Added pagnination on browse media
+* Remade manage media to fit with current website style (Added dropdown, flipable cards)
 
 ### Back-End
 
-* 
+* Added quantity to DB
+* Put a cap on renewall
+* Automatically returns borrowed media if due date is the current date
+* Error handling - Messages for succsess/errors
 
