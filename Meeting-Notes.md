@@ -189,7 +189,7 @@
 * Attempted to connect emailing service to backend
 * continue with renewing media 
 
-## Day 7: 1/11/2024
+## Day 7: 1/12/2024
 
 ### Front-End
 * renew media display correct date
@@ -198,7 +198,7 @@
 
 * Renewing Media
 
-## Day 8: 2/11/2024
+## Day 8: 2/12/2024
 
 ### Front-End
 
@@ -211,4 +211,12 @@
 * Put a cap on renewall
 * Automatically returns borrowed media if due date is the current date
 * Error handling - Messages for succsess/errors
+
+## Day 9: 3/12/2024
+### Front-End
+* display error/success messages
+### Back-End
+* return media on duedate
+* cant borrow and reserve on the same account 
+
 
