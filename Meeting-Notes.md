@@ -218,5 +218,6 @@
 ### Back-End
 * return media on duedate
 * cant borrow and reserve on the same account 
+* increase/decrease Quantiy on add/return 
 
 
