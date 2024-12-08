@@ -1,7 +1,4 @@
 ## Sprint 1
-### Duration
-
-### Sprint Goal
 
 ### Participants
 Sam Knowles, Joe Grierson, Sohaib Khan
