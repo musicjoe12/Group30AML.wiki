@@ -25,7 +25,7 @@ Sam Knowles, Joe Grierson, Sohaib Khan
 Sam Knowles, Joe Grierson, Sohaib Khan
 ### What went well
 * Sucsessfully implemented all use cases in a working state
-* Effective disley stand up meetings so we all knew what each other were doing
+* Effective dailey stand up meetings so we all knew what each other were doing
 * Good attendance in person and online by group members
 * Significant UI design upgrades to keep the style of the website consistant
 ### What didnt
